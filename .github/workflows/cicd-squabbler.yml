@@ -25,7 +25,7 @@ jobs:
       contents: read
       pull-requests: read
       attestations: read
-    uses: metadatastician/standards/.github/workflows/cicd-squabbler-reusable.yml@60382738566ffbb7d6bf364b12f4f583e12af750
+    uses: metadatastician/standards/.github/workflows/cicd-squabbler-reusable.yml@de59a42e2b9ab1ea69209663a09117c4f51dfb70
     with:
       pr-number: ${{ github.event.pull_request.number && format('{0}', github.event.pull_request.number) || '' }}
     secrets:
